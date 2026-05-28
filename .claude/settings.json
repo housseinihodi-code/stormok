@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(PORT=3001 npm run build)",
+      "Bash(rm -f ~/Bureau/stormconnex_deploy.zip)",
+      "Bash(zip -r '~/Bureau/stormconnex_deploy.zip' server/ client/build/ admin/build/ package.json package-lock.json --exclude 'server/node_modules/*')"
+    ]
+  }
+}

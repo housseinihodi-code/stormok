@@ -1,0 +1,28 @@
+{
+  "short_name": "Storm Connect",
+  "name": "Storm Connect - De la rencontre à l'union",
+  "description": "De la rencontre à l'union. Rejoignez une communauté de célibataires engagés avec le système Three-Way Connection.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/stom.PNG",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/stom.PNG",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["social", "lifestyle"],
+  "screenshots": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "site-de-rencontre",
+  "version": "1.0.0",
+  "description": "Plateforme de mariage sérieuse avec système Three-Way Connection",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "deploy": "npm install && cp client/public/sw.js client/build/sw.js && node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev:admin": "concurrently \"npm run server\" \"npm run admin\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "admin": "cd admin && PORT=3001 npm start",
+    "build": "echo 'Builds pre-compiled locally'",
+    "build:admin": "echo 'Admin build pre-compiled locally'",
+    "install-all": "npm install && cd client && npm install && cd admin && npm install",
+    "create-admin": "node create-admins.js"
+  },
+  "keywords": [
+    "dating",
+    "matchmaking",
+    "marriage"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.23.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.7",
+    "socket.io": "^4.6.1",
+    "stripe": "^14.5.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}

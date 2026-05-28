@@ -1,0 +1,16 @@
+node_modules/
+client/node_modules/
+admin/node_modules/
+client/build/
+admin/build/
+server/uploads/
+server/.env
+client/.env
+admin/.env
+.env
+# Ne pas ignorer les templates
+!server/.env.example
+!client/.env.example
+!admin/.env.example
+*.log
+.DS_Store
